@@ -13,7 +13,8 @@ def main(_args):
 def menu():
     glibs_base_tools.clear_console()    
     # Uncomment the test you want to run:
-    subproc()
+    #subproc()
+    subprocShell()
     #test()
 
 def subproc():
@@ -30,6 +31,17 @@ def subproc():
     print(result.stderr)
     print('returncode:')
     print(result.returncode)
+
+def subprocShell():
+    print("==== Run a subprocess with shell ====")
+    result = subprocess.run('ls -la', shell=True, capture_output=True, text=True)
+    print(result.stdout)
+    print(result.stderr)
+
+
+
+
+
 
 
 
