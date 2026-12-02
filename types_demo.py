@@ -17,9 +17,9 @@ def menu():
     #type_check()
     #types_conversion()
     #string_base()
-    string_functions()
+    #string_functions()
     #string_formatting()
-    #string_prefixes()
+    string_prefixes()
     #demo_dates()
     #demo_binary()
     #test()
@@ -125,7 +125,7 @@ def string_prefixes():
     print(r"Raw string: C:\python\name.txt") # Raw string: C:\python\name.txt
     print(f"Formatted string: {1+1}") # Formatted string: 2
     b = b"Byte string: \x41\x42\x43" # Byte string: ABC
-    print(b)
+    print(b) # Byte string: b'Byte string: ABC'
     print(type(b)) # <class 'bytes'>
 
 def demo_dates():
