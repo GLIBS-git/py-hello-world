@@ -14,10 +14,10 @@ def main(_args):
 def menu():
     glibs_base_tools.clear_console()    
     # Uncomment the test you want to run:
-    type_check()
+    #type_check()
     #types_conversion()
     #string_base()
-    #demo_string_functions()
+    string_functions()
     #string_formatting()
     #string_prefixes()
     #demo_dates()
@@ -91,7 +91,7 @@ Multiline text 3'''
     path = r"C:\python\name.txt"
     print(path)
 
-def demo_string_functions():
+def string_functions():
     print("==== String functions ====")
     print("aBcD".lower()) # abcd
     print("aBcD".upper()) # ABCD
@@ -100,7 +100,9 @@ def demo_string_functions():
     print(len("012345")) # 6
     print("12" in "012345667") # True
     print("ab" not in "012345667") # True
-    print("  ab  ".strip()) # ab
+    print("|" + "  ab  ".strip() + "|") # |ab|
+    print("|" + "  ab  ".rstrip() + "|") # |  ab|
+    print("|" + "  ab  ".lstrip() + "|") # |ab  |
     print("0123456789".find("23")) # 2
     print((" 0123456789 " * 5).replace("45", "abcd")) #  0123abcd6789  0123abcd6789  0123abcd6789  0123abcd6789  0123abcd6789 
     print((" 0123456789 " * 5).replace("45", "abcd", 3)) #  0123abcd6789  0123abcd6789  0123abcd6789  0123456789  0123456789 

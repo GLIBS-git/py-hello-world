@@ -14,7 +14,8 @@ def menu():
     glibs_base_tools.clear_console()    
     # Uncomment the test you want to run:
     #subproc()
-    subprocShell()
+    #subprocShell()
+    subprocPopen()
     #test()
 
 def subproc():
@@ -38,8 +39,23 @@ def subprocShell():
     print(result.stdout)
     print(result.stderr)
 
+def subprocPopen():
+    print("==== Run a subprocess with Popen ====")
+    process = subprocess.Popen(['ls', '-la'], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    stdout, stderr = process.communicate()
+    print('stdout:')
+    print(stdout)
+    print('stderr:')
+    print(stderr)
 
-
+def subprocPopenShell():
+    print("==== Run a subprocess with Popen ====")
+    process = subprocess.Popen('ls -la', shell=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    stdout, stderr = process.communicate()
+    print('stdout:')
+    print(stdout)
+    print('stderr:')
+    print(stderr)
 
 
 
