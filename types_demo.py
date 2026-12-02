@@ -120,7 +120,7 @@ def string_formatting():
 
 def string_prefixes():
     print("==== String prefixes ====")
-    print("Raw string: C:\python\name.txt") # Raw string: C:\python
+    print("Raw string: C:\python\name.txt") # C:\python
                                             # ame.txt
     print(r"Raw string: C:\python\name.txt") # Raw string: C:\python\name.txt
     print(f"Formatted string: {1+1}") # Formatted string: 2
