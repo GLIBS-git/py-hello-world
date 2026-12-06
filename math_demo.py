@@ -95,14 +95,18 @@ def demo_bitwise():
     print("==== Demo bitwise operations ====")
     a: int = 5  # 101 in binary
     b: int = 3  # 011 in binary
-    print(a & b)  # 001 (1 in decimal)
-    print(a | b)  # 111 (7 in decimal)
-    print(a ^ b)  # 110 (6 in decimal)
-    print(~a)  # -6 (complement of a)
-    print(a << 1)  # 1010 (10 in decimal)
-    print(a >> 1)  # 010 (2 in decimal)
+    print(f"{a:04b}") # 0101
+    print(f"{b:04b}") # 0011
+    print(f"{(a & b):04b}")  # 0001
+    print(f"{(a | b):04b}")  # 0111
+    print(f"{(a ^ b):04b}")  # 0110
+    print(f"{~a:04b}")  # -110 (complement of a)
+    print(f"{(a << 1):04b}")  # 1010
+    print(f"{(a >> 1):04b}")  # 0010
     print(int(0b1000)) # 8
     byte: bytes = bytes([8])
+    print(byte) # b'\x08'
+    byte: bytes = bytes([8, 8, 8, 8])
     print(byte) # b'\x08'
     print(f'{byte[0]:b}') # 1000
     print(f'{byte[0]:08b}') # 00001000
