@@ -13,10 +13,10 @@ def main(_args):
 def menu():
     glibs_base_tools.clear_console()    
     # Uncomment the test you want to run:
-    #demo_arythmetic()
+    demo_arythmetic()
     #demo_decimal()
     #demo_random()
-    demo_bitwise()
+    #demo_bitwise()
     #test()
 
 def demo_arythmetic():
@@ -37,6 +37,13 @@ def demo_arythmetic():
     print(abs(-1))
     print(min(1, 2, 3))
     print(max(1, 2, 3))
+    x: int; y: int
+    # Assignment expression (walrus operator)
+    print(x := 1) # 1
+    print(x) # 1
+    print(y := (x := 2)) # 2
+    print(x) # 2
+    print(y) # 2
 
 def demo_decimal():
     print("==== Demo of decimal type ====")
