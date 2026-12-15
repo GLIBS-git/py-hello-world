@@ -13,13 +13,14 @@ def main(_args):
 def menu():
     glibs_base_tools.clear_console()    
     # Uncomment the test you want to run:
-    demo_arythmetic()
-    #demo_decimal()
-    #demo_random()
-    #demo_bitwise()
+    #arythmetics()
+    assignments()
+    #decimals()
+    #randoms()
+    #bitwise()
     #test()
 
-def demo_arythmetic():
+def arythmetics():
     print("==== Demo of arythmetic ====")
     a = 7
     b = 2
@@ -37,6 +38,9 @@ def demo_arythmetic():
     print(abs(-1))
     print(min(1, 2, 3))
     print(max(1, 2, 3))
+
+def assignments():
+    print("==== Demo of arythmetic ====")
     x: int; y: int
     # Assignment expression (walrus operator)
     print(x := 1) # 1
@@ -45,7 +49,7 @@ def demo_arythmetic():
     print(x) # 2
     print(y) # 2
 
-def demo_decimal():
+def decimals():
     print("==== Demo of decimal type ====")
     dn1 = Decimal("1.11111")
     dn2 = Decimal("1.11111")
@@ -75,7 +79,7 @@ def demo_decimal():
     print(Decimal("1.1")**2)
     print(pow(Decimal("1.1"),2))
 
-def demo_random():
+def randoms():
     print("==== Demo random numbers ====")
     print(random.random()) # 0 <= Random float number < 1
     print(random.random() * 100) # 0 <= Random float nunber < 100
@@ -98,7 +102,7 @@ def demo_random():
     print(random.choice(char_list)) # Select any element from the list
     print(random.choice(char_list))
 
-def demo_bitwise():
+def bitwise():
     print("==== Demo bitwise operations ====")
     a: int = 5  # 101 in binary
     b: int = 3  # 011 in binary
